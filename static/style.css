@@ -1,0 +1,19 @@
+body {
+  background: #0a0a0f;
+  color: #00d4ff;
+  font-family: Arial;
+}
+
+button {
+  background: #10b981;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+pre {
+  background: black;
+  padding: 10px;
+  height: 300px;
+  overflow: auto;
+}

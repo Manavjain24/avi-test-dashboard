@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pyyaml
+aiohttp
+python-multipart
+jinja2

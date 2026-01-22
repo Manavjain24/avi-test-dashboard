@@ -1,0 +1,7 @@
+api:
+  base_url: "https://semantic-brandea-banao-dc0490ed0.koyeb.app"
+
+tests:
+  - name: "disable-vs"
+    target_vs: "backend-vs-t1r_1000-1"
+    parallel_count: 2
